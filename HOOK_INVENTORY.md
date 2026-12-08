@@ -6,9 +6,9 @@
 |---|---|
 | Plugin name | Runeword Tooltip |
 | Plugin ID | runeword-tooltip |
-| Release version | 1.0.0 |
+| Release version | 1.0.1 |
 | Inventory updated | 2026-12-08 |
-| Source revision | v1.0.0 release source |
+| Source revision | v1.0.1 release source |
 | D2R build(s) audited | No game-code hooks; Win32 UI-thread input; per-build in-game validation remains required |
 | D2RLoader SDK / Plugin ABI | SDK 0.5.0 at 8d6bf3633554800f0f870d9ae84fc1935ce223a3 / ABI 5 |
 | Audit status | Complete |
@@ -60,3 +60,7 @@ The optional Grail On provider retains its own separately audited hooks.
 Automated coverage includes actual Win32 hook installation/removal on an
 invisible test-owned window, callback guards, forwarding and pagination.
 Automated checks do not replace user-run game and UI-scale verification.
+
+2026-12-08 maintenance: links the permitted Grail On fork and its release;
+all tooltip matching, input, rendering and hook code are unchanged. Only version
+metadata and integration documentation changed.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Link the compatible Grail On fork and clarify its original author and optional
+  live collection-status integration. Tooltip behavior is unchanged.
+
 ## 1.0.0
 
 - Hold Ctrl, Shift or Alt over an entirely empty socketed nonmagical base to

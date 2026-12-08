@@ -8,7 +8,7 @@ scroll down for the next page or up for the previous page.
 Inferior, normal, superior and ethereal bases are supported. Partially filled,
 completed, unsocketed and magical-quality items show no list.
 
-Version **1.0.0** · Author **MadMike** · Windows x64 · MIT License
+Version **1.0.1** · Author **MadMike** · Windows x64 · MIT License
 
 ## Standalone mode and optional Grail On integration
 
@@ -20,11 +20,10 @@ from the [MadMike616/D2R-Tools fork](https://github.com/MadMike616/D2R-Tools),
 or a future upstream build implementing the same service. An ordinary Grail On
 installation does not supply this extra interface just by being installed.
 
-**Integration release status:** the fork currently preserves upstream source.
-The modified Grail On source and DLL are not publicly released pending the
-creator's redistribution permission; upstream states “All rights reserved.”
-The fork alone does not enable collection colors. This tooltip plugin's
-standalone TXT mode is available independently.
+Install [Grail On fork 1.0.0](https://github.com/MadMike616/D2R-Tools/releases/tag/grail-on-v1.0.0)
+for the live service. Its original creator and plugin author is **Wild Healer**;
+**MadMike** maintains the fork with the creator's permission. The two DLLs
+remain separate. Standalone TXT mode remains available without Grail On.
 
 | Available data | Tooltip behavior |
 |---|---|

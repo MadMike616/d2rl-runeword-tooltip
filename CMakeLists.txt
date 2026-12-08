@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.29)
-project(RunewordTooltip VERSION 1.0.0 LANGUAGES CXX RC)
+project(RunewordTooltip VERSION 1.0.1 LANGUAGES CXX RC)
 find_package(D2RLPlugin 0.5.0 EXACT CONFIG REQUIRED)
 add_library(runeword-tooltip SHARED src/plugin.cpp src/plugin.rc)
 target_link_libraries(runeword-tooltip PRIVATE D2RLPlugin::D2RLPlugin user32)

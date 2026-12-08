@@ -17,7 +17,7 @@ namespace Comm = D2RL::PluginCommunication;
 using namespace RunewordTooltip;
 constexpr D2RL::PluginInfo Info{
     .infoSize = D2RL::PluginInfoSize, .abiVersion = D2RL_PLUGIN_ABI_VERSION,
-    .id = "runeword-tooltip", .name = "Runeword Tooltip", .version = "1.0.0", .author = "MadMike",
+    .id = "runeword-tooltip", .name = "Runeword Tooltip", .version = "1.0.1", .author = "MadMike",
     .description = "Hold a modifier over an empty socketed base to list Grail On or TXT runewords, with optional collection colors.",
     .flags = D2RL::PluginFlags::Client | D2RL::PluginFlags::NativeHooks,
 };

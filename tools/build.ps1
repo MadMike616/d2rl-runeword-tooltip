@@ -35,6 +35,6 @@ $batchPath=Join-Path $buildRoot 'build-release.cmd'
 & cmd.exe /d /c $batchPath
 if($LASTEXITCODE -ne 0){throw "Build/tests failed ($LASTEXITCODE)."}
 $dll=Get-Item -LiteralPath (Join-Path $buildRoot 'd2rl-runeword-tooltip.dll')
-if($dll.VersionInfo.FileVersion -ne '1.0.0' -or $dll.VersionInfo.ProductVersion -ne '1.0.0' -or $dll.VersionInfo.CompanyName -ne 'MadMike'){throw 'Metadata mismatch'}
+if($dll.VersionInfo.FileVersion -ne '1.0.1' -or $dll.VersionInfo.ProductVersion -ne '1.0.1' -or $dll.VersionInfo.CompanyName -ne 'MadMike'){throw 'Metadata mismatch'}
 $dll | Select-Object FullName,@{n='FileVersion';e={$_.VersionInfo.FileVersion}},@{n='ProductVersion';e={$_.VersionInfo.ProductVersion}}
 Get-FileHash -LiteralPath $dll.FullName -Algorithm SHA256
