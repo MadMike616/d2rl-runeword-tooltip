@@ -1,0 +1,12 @@
+# Hold the modifier over a nonmagical base with ALL socket slots empty.
+# Scroll the mouse wheel to browse long lists while the modifier is held.
+[settings]
+enabled = true
+modifier = "Ctrl" # Ctrl, Shift or Alt
+page_size = 5 # 1 through 16 runewords per page
+# Blank uses the active mod's loose data/global/excel folder.
+# For packed/BIN-only mods, point to matching extracted TXT tables instead.
+txt_directory = ''
+
+[iht]
+exclude = false

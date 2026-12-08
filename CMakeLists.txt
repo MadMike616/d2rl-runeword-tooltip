@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.29)
+project(RunewordTooltip VERSION 1.0.0 LANGUAGES CXX RC)
+find_package(D2RLPlugin 0.5.0 EXACT CONFIG REQUIRED)
+add_library(runeword-tooltip SHARED src/plugin.cpp src/plugin.rc)
+target_link_libraries(runeword-tooltip PRIVATE D2RLPlugin::D2RLPlugin user32)
+target_compile_features(runeword-tooltip PRIVATE cxx_std_20)
+target_compile_options(runeword-tooltip PRIVATE "$<$<COMPILE_LANGUAGE:CXX>:/W4;/WX;/permissive-;/utf-8;/Brepro>")
+set_target_properties(runeword-tooltip PROPERTIES PREFIX "d2rl-" MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
