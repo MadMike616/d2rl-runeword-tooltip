@@ -148,3 +148,7 @@ not live game pointers or item handles. Providers snapshot under their lock
 and release it before visiting records. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 If you redistribute this plugin or a modified version, credit to **MadMike** in your README or release description is appreciated. This credit is optional under the MIT License and is not an additional license condition. MIT's copyright and license notice requirements still apply.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for release history.
